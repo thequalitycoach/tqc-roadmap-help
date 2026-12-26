@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.000
+Administrators: import courses: Bring courses in from Canvas, Google Classroom, or a course list as unpublished drafts, using the synthetic sample export.
+
+2
+00:00:03.000 --> 00:00:08.000
+Import courses. Under Program, open Import courses. Classes also has an Import courses button.
+
+3
+00:00:08.000 --> 00:00:13.000
+Choose the source. Canvas (.imscc), Google Classroom (Google Takeout), or a course list from another system (CSV or XLSX plus course files).
+
+4
+00:00:13.000 --> 00:00:18.000
+How to export. Each source shows its export steps. Canvas: Settings, Export Course Content, Course.
+
+5
+00:00:18.000 --> 00:00:23.000
+Practice safely. The synthetic sample export is a made-up Canvas course.
+
+6
+00:00:23.000 --> 00:00:28.000
+Four stages. Source and upload, Check and choose, Preview and confirm, then Build and report.
+
+7
+00:00:28.000 --> 00:00:33.000
+What we found. Courses, modules, items, questions, and files found, with how many need attention.
+
+8
+00:00:33.000 --> 00:00:38.000
+Choose. On the same screen, pick the courses to bring in (Items to bring in lists each one). A long list starts unticked with a search box; up to 20 per import. Everything arrives unpublished.
+
+9
+00:00:38.000 --> 00:00:43.000
+Roadmap details. Give each course a code. Paste a description if the export has none. Phase, hours, standard, competencies, and instructors stay blank unless you set them.
+
+10
+00:00:43.000 --> 00:00:48.000
+Warnings. What can’t come across is listed first: rebuild, then needs attention. Notes fold away.
+
+11
+00:00:48.000 --> 00:00:53.000
+Preview. The modules and items that will be created, all as drafts.
+
+12
+00:00:53.000 --> 00:00:58.000
+Confirm. On the same screen. Existing courses are never overwritten. You can cancel while it runs.
+
+13
+00:00:58.000 --> 00:01:03.000
+Import report. Open each draft, fix what needs attention, or remove the imported drafts.

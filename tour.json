@@ -1,0 +1,100 @@
+{
+  "id": "tour",
+  "label": "For superintendents",
+  "title": "New/Early Career Superintendent Pathway",
+  "summary": "From the day you’re hired through Year 3: your next step, sessions, coaching, hours, and badges in one place.",
+  "video": "videos/tour.mp4",
+  "captions": "videos/tour.vtt",
+  "poster": "shots/tour-poster.png",
+  "seconds": 115,
+  "transcript": [
+    "If you’re a new or early career superintendent, this is for you. In the next two minutes, I’ll show you how simple it is to grow as a leader when everything lives in one place.",
+    "Getting in takes seconds. Use your email and a password you choose. The very first time, one emailed link sets you up.",
+    "Your pathway opens right away. It tells you where you are, the one thing to do next, and exactly what each phase needs, from the day you’re hired through Year 3. Every screen opens quickly, on any device.",
+    "Every session, coaching call, and due date sits on one calendar, so nothing sneaks up on you.",
+    "Courses work the way you’d expect: modules, readings, quizzes, and discussions, with a progress bar that shows what’s left.",
+    "Want more? Browse the catalog and enroll yourself with one click. It lands on your calendar automatically.",
+    "Logging a coaching session takes under a minute, with its focus and your next step. Your school-year total toward thirty hours, and how often you meet with your coach, add up on their own.",
+    "As you finish, you earn badges aligned to the state superintendent standards. Each one has a printable proof page with a QR code, and it can travel to any badge wallet.",
+    "When evaluation time comes, your evidence is already organized by standard, in a report your board can read in minutes.",
+    "And you stay in control. You decide, person by person, what your coach, your mentor, and your board president can see.",
+    "Coaches and mentors see their own people at a glance, with anyone who needs a nudge flagged at the top, and a booking link that makes the next meeting one click away.",
+    "For program staff, approvals take a single click, with an undo if you change your mind. Attendance can even take care of itself, with a check-in code or a Zoom report.",
+    "And if you ever get stuck, help is built right in, with a Show me button and a short video for the main screens.",
+    "Explore the demo, or sign in, and see for yourself how much easier your first three years can be."
+  ],
+  "shots": [
+    {
+      "file": "shots/tour-title.jpg",
+      "title": "New/Early Career Superintendent Pathway",
+      "text": "If you’re a new or early career superintendent, this is for you. In the next two minutes, I’ll show you how simple it is to grow as a leader when everything lives in one place."
+    },
+    {
+      "file": "shots/tour-signin.jpg",
+      "title": "Sign in in seconds",
+      "text": "Getting in takes seconds. Use your email and a password you choose. The very first time, one emailed link sets you up."
+    },
+    {
+      "file": "shots/tour-pathway.jpg",
+      "title": "Always know your next step",
+      "text": "Your pathway opens right away. It tells you where you are, the one thing to do next, and exactly what each phase needs, from the day you’re hired through Year 3. Every screen opens quickly, on any device."
+    },
+    {
+      "file": "shots/tour-calendar.jpg",
+      "title": "One calendar for everything",
+      "text": "Every session, coaching call, and due date sits on one calendar, so nothing sneaks up on you."
+    },
+    {
+      "file": "shots/tour-course.jpg",
+      "title": "Courses that just work",
+      "text": "Courses work the way you’d expect: modules, readings, quizzes, and discussions, with a progress bar that shows what’s left."
+    },
+    {
+      "file": "shots/tour-catalog.jpg",
+      "title": "Enroll yourself in one click",
+      "text": "Want more? Browse the catalog and enroll yourself with one click. It lands on your calendar automatically."
+    },
+    {
+      "file": "shots/tour-hours.jpg",
+      "title": "Your hours add themselves up",
+      "text": "Logging a coaching session takes under a minute, with its focus and your next step. Your school-year total toward thirty hours, and how often you meet with your coach, add up on their own."
+    },
+    {
+      "file": "shots/tour-badges.jpg",
+      "title": "Badges that show real growth",
+      "text": "As you finish, you earn badges aligned to the state superintendent standards. Each one has a printable proof page with a QR code, and it can travel to any badge wallet."
+    },
+    {
+      "file": "shots/tour-standards.jpg",
+      "title": "Ready for your evaluation",
+      "text": "When evaluation time comes, your evidence is already organized by standard, in a report your board can read in minutes."
+    },
+    {
+      "file": "shots/tour-sharing.jpg",
+      "title": "You choose who sees what",
+      "text": "And you stay in control. You decide, person by person, what your coach, your mentor, and your board president can see."
+    },
+    {
+      "file": "shots/tour-coach.jpg",
+      "title": "Coaches see just their people",
+      "text": "Coaches and mentors see their own people at a glance, with anyone who needs a nudge flagged at the top, and a booking link that makes the next meeting one click away."
+    },
+    {
+      "file": "shots/tour-approvals.jpg",
+      "title": "Approvals in a click, with Undo",
+      "text": "For program staff, approvals take a single click, with an undo if you change your mind. Attendance can even take care of itself, with a check-in code or a Zoom report."
+    },
+    {
+      "file": "shots/tour-help.jpg",
+      "title": "Help on every screen",
+      "text": "And if you ever get stuck, help is built right in, with a Show me button and a short video for the main screens."
+    },
+    {
+      "file": "shots/tour-end.jpg",
+      "title": "Explore the demo, or sign in",
+      "text": "Explore the demo, or sign in, and see for yourself how much easier your first three years can be."
+    }
+  ],
+  "disclosure": "Narration is an AI-generated copy of the program founder’s voice, used with permission.",
+  "voice": "clone"
+}

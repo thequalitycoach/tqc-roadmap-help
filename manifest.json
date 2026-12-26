@@ -1,0 +1,1100 @@
+[
+  {
+    "id": "signing-in",
+    "title": "Signing in",
+    "summary": "Get your password link, sign in, and find the demo and the guide.",
+    "roles": [
+      "all"
+    ],
+    "video": "videos/signing-in.mp4",
+    "captions": "videos/signing-in.vtt",
+    "seconds": 58,
+    "shots": [
+      {
+        "file": "shots/signing-in-01.png",
+        "title": "The sign-in page",
+        "text": "Go to roadmap.thequalitycoach.com and bookmark it."
+      },
+      {
+        "file": "shots/signing-in-02.png",
+        "title": "Email",
+        "text": "Type the email address the program has for you."
+      },
+      {
+        "file": "shots/signing-in-03.png",
+        "title": "Password",
+        "text": "Type your password. Passwords are stored only as scrambled hashes."
+      },
+      {
+        "file": "shots/signing-in-04.png",
+        "title": "Sign in",
+        "text": "Opens your pathway. After five wrong tries, each new try waits a little longer; the message says how long."
+      },
+      {
+        "file": "shots/signing-in-05.png",
+        "title": "First time here, or forgot your password?",
+        "text": "Click this the first time you sign in, or whenever you forget your password."
+      },
+      {
+        "file": "shots/signing-in-06.png",
+        "title": "Email me a link",
+        "text": "Type your email and click Email me a link. It comes from The Quality Coach (joe@thequalitycoach.com), works once, and lasts 24 hours. Not there in a few minutes? Check your spam folder."
+      },
+      {
+        "file": "shots/signing-in-07.png",
+        "title": "Request access",
+        "text": "Not in the program yet? Click Request access and tell the program team who you are. They’ll email you."
+      },
+      {
+        "file": "shots/signing-in-08.png",
+        "title": "Set your password",
+        "text": "The link opens this page. Choose 10+ characters with a letter and a number (not a common word like “password”), type it twice, and click Set password and sign in."
+      },
+      {
+        "file": "shots/signing-in-09.png",
+        "title": "Explore the demo",
+        "text": "Choose mentor/coach, board president, superintendent, or site administrator. All public demo views use sample people and are view only."
+      },
+      {
+        "file": "shots/signing-in-10.png",
+        "title": "Choose a role",
+        "text": "View as a mentor/coach, board president, superintendent, or site administrator. Board president is a sample preview, not a live login."
+      },
+      {
+        "file": "shots/signing-in-11.png",
+        "title": "How-to guide",
+        "text": "Step-by-step help with pictures, even before you sign in."
+      }
+    ]
+  },
+  {
+    "id": "getting-around",
+    "title": "Getting around",
+    "summary": "Tabs, Back, Help, Feedback, your password, and signing out.",
+    "roles": [
+      "all"
+    ],
+    "video": "videos/getting-around.mp4",
+    "captions": "videos/getting-around.vtt",
+    "seconds": 78,
+    "shots": [
+      {
+        "file": "shots/getting-around-01.png",
+        "title": "Tabs",
+        "text": "Switch between My Pathway, Calendar, Course Catalog, Phases, Badges, Hours, Evaluation, Standards Alignment, and Sharing & goals."
+      },
+      {
+        "file": "shots/getting-around-02.png",
+        "title": "My Pathway",
+        "text": "Where you are, what is coming up, your phases, badges, hours, and evaluation."
+      },
+      {
+        "file": "shots/getting-around-03.png",
+        "title": "Calendar",
+        "text": "Sessions, coaching, assignments due, and offerings you can enroll in, by month."
+      },
+      {
+        "file": "shots/getting-around-04.png",
+        "title": "Course Catalog",
+        "text": "Sign up for standalone sessions and events, and choose your Years 2 and 3 path."
+      },
+      {
+        "file": "shots/getting-around-05.png",
+        "title": "Phases",
+        "text": "Select a phase to review its requirements and classes."
+      },
+      {
+        "file": "shots/getting-around-06.png",
+        "title": "Badges",
+        "text": "Review phase, Competency Series, and session badges."
+      },
+      {
+        "file": "shots/getting-around-07.png",
+        "title": "Hours",
+        "text": "See totals and the log, and submit learning hours."
+      },
+      {
+        "file": "shots/getting-around-08.png",
+        "title": "Evaluation",
+        "text": "Choose MSBA, MCE Policy 1720, a local tool, or standards only. This tab is hidden from mentors."
+      },
+      {
+        "file": "shots/getting-around-09.png",
+        "title": "Standards Alignment",
+        "text": "Review evidence by DESE standard and print your report."
+      },
+      {
+        "file": "shots/getting-around-10.png",
+        "title": "Sharing & goals",
+        "text": "Choose what your coach, mentor, and board president can see, and write your evaluation goals."
+      },
+      {
+        "file": "shots/getting-around-11.png",
+        "title": "Back",
+        "text": "Goes back one screen, for example from the calendar to your pathway."
+      },
+      {
+        "file": "shots/getting-around-12.png",
+        "title": "Help",
+        "text": "Opens the how-to guide, with pictures and Show me buttons."
+      },
+      {
+        "file": "shots/getting-around-13.png",
+        "title": "Feedback",
+        "text": "Tell MASA and TQC what is working and what to change. Program administrators read it."
+      },
+      {
+        "file": "shots/getting-around-14.png",
+        "title": "Change password",
+        "text": "The key button changes your password."
+      },
+      {
+        "file": "shots/getting-around-15.png",
+        "title": "Sign out",
+        "text": "Ends your session on this device."
+      }
+    ]
+  },
+  {
+    "id": "demo-roles",
+    "title": "Explore the demo by role",
+    "summary": "Choose and switch roles, including coach, mentor, board, superintendent, and administrator previews.",
+    "roles": [
+      "all"
+    ],
+    "video": "videos/demo-roles.mp4",
+    "captions": "videos/demo-roles.vtt",
+    "seconds": 33,
+    "shots": [
+      {
+        "file": "shots/demo-roles-01.png",
+        "title": "Choose a role",
+        "text": "Explore the demo opens four choices. Every public preview is view only and uses sample people."
+      },
+      {
+        "file": "shots/demo-roles-02.png",
+        "title": "Mentor/coach: coach view",
+        "text": "The coach preview shows a sample roster of their own people. Notes and goals follow each superintendent’s sharing choices."
+      },
+      {
+        "file": "shots/demo-roles-03.png",
+        "title": "Mentor view",
+        "text": "Switch to Mentor/coach: mentor view. Evaluation and coaching notes are hidden."
+      },
+      {
+        "file": "shots/demo-roles-04.png",
+        "title": "Board president view",
+        "text": "One page: the superintendent’s completed learning by standard and the goals they chose to share. Nothing else."
+      },
+      {
+        "file": "shots/demo-roles-05.png",
+        "title": "Superintendent preview",
+        "text": "One sample pathway, with Calendar, Course Catalog, Phases, Badges, Hours, Evaluation, Standards Alignment, and Sharing & goals."
+      },
+      {
+        "file": "shots/demo-roles-06.png",
+        "title": "Site administrator preview",
+        "text": "The sample roster and every pathway tab. In this public preview, approvals and changes are turned off."
+      }
+    ]
+  },
+  {
+    "id": "phases",
+    "title": "Using the Phases tab",
+    "summary": "Read each phase’s requirements and open its classes.",
+    "roles": [
+      "sup",
+      "coach"
+    ],
+    "video": "videos/phases.mp4",
+    "captions": "videos/phases.vtt",
+    "seconds": 23,
+    "shots": [
+      {
+        "file": "shots/phases-01.png",
+        "title": "Phases",
+        "text": "Open Phases for Onboarding, Year 1, Year 2, and Year 3. Cards show badge status, hours, and required events."
+      },
+      {
+        "file": "shots/phases-02.png",
+        "title": "Phase details",
+        "text": "Select a phase to see its ALEs, required events, your Years 2 and 3 path, and progress toward its badge."
+      },
+      {
+        "file": "shots/phases-03.png",
+        "title": "Open a class",
+        "text": "Click a class title for session details, materials, and assignments."
+      },
+      {
+        "file": "shots/phases-04.png",
+        "title": "Back to the phase",
+        "text": "Back returns to the Phases tab and the phase you selected."
+      }
+    ]
+  },
+  {
+    "id": "badges",
+    "title": "Using the Badges tab",
+    "summary": "Understand phase, series, and session badges and follow their standards.",
+    "roles": [
+      "sup"
+    ],
+    "video": "videos/badges.mp4",
+    "captions": "videos/badges.vtt",
+    "seconds": 28,
+    "shots": [
+      {
+        "file": "shots/badges-01.png",
+        "title": "Badges",
+        "text": "Open Badges to review the yearly completion badges, Competency Series, and the MASA/TQC Pathway Certificate of Completion."
+      },
+      {
+        "file": "shots/badges-02.png",
+        "title": "Session badges",
+        "text": "Session badges show aligned DESE and AASA standards and earned hours."
+      },
+      {
+        "file": "shots/badges-03.png",
+        "title": "Follow a standard",
+        "text": "Click a session badge to open its standard in Standards Alignment, with events and a sample goal."
+      },
+      {
+        "file": "shots/badges-04.png",
+        "title": "Back to badges",
+        "text": "Back returns to Badges. The certificate recognizes professional learning, not Missouri educator certification."
+      },
+      {
+        "file": "shots/badges-05.png",
+        "title": "Proof of growth",
+        "text": "Each earned badge opens a printable page of the sessions, dates, evidence, and indicators covered, to share with your board president."
+      }
+    ]
+  },
+  {
+    "id": "hours",
+    "title": "Using the Hours tab",
+    "summary": "Read totals and the log, and submit hours for approval.",
+    "roles": [
+      "sup",
+      "coach"
+    ],
+    "video": "videos/hours.mp4",
+    "captions": "videos/hours.vtt",
+    "seconds": 28,
+    "shots": [
+      {
+        "file": "shots/hours-01.png",
+        "title": "Hours by category",
+        "text": "Open Hours to see coaching, mentoring, and other learning totals."
+      },
+      {
+        "file": "shots/hours-02.png",
+        "title": "Hours log",
+        "text": "Review dates, categories, phases, hours, and approval status. Notes follow the role’s privacy rules."
+      },
+      {
+        "file": "shots/hours-03.png",
+        "title": "ALEs coming up",
+        "text": "The next Authentic Learning Experiences, so coaching and mentoring connect to them."
+      },
+      {
+        "file": "shots/hours-04.png",
+        "title": "Log hours",
+        "text": "Choose the category, hours, date, and phase; for coaching or mentoring, check the ALEs it connected to. Log each regional meeting or conference on its own line."
+      },
+      {
+        "file": "shots/hours-05.png",
+        "title": "Approval and counting",
+        "text": "Member entries wait for administrator approval before they count toward phase badges. Mentors log Mentoring hours only."
+      }
+    ]
+  },
+  {
+    "id": "evaluation",
+    "title": "Using the Evaluation tab",
+    "summary": "Choose the board’s evaluation tool and prepare a blank local tool.",
+    "roles": [
+      "sup"
+    ],
+    "video": "videos/evaluation.mp4",
+    "captions": "videos/evaluation.vtt",
+    "seconds": 23,
+    "shots": [
+      {
+        "file": "shots/evaluation-01.png",
+        "title": "Evaluation",
+        "text": "Open Evaluation and choose MSBA, MCE Policy 1720, a local tool, or standards only. Mentors cannot see this tab."
+      },
+      {
+        "file": "shots/evaluation-02.png",
+        "title": "Pick a tool",
+        "text": "Your choice saves right away. Badges and Standards Alignment follow it."
+      },
+      {
+        "file": "shots/evaluation-03.png",
+        "title": "Your local tool",
+        "text": "Name the district’s tool and upload a blank copy only. Do not upload ratings, board comments, or student information."
+      },
+      {
+        "file": "shots/evaluation-04.png",
+        "title": "Use the alignment report",
+        "text": "Standards Alignment organizes the evidence for board discussion and printing. Public preview choices are not saved."
+      }
+    ]
+  },
+  {
+    "id": "standards-alignment",
+    "title": "Using Standards Alignment",
+    "summary": "Expand your evidence by standard and print a board-ready report.",
+    "roles": [
+      "sup",
+      "coach"
+    ],
+    "video": "videos/standards-alignment.mp4",
+    "captions": "videos/standards-alignment.vtt",
+    "seconds": 23,
+    "shots": [
+      {
+        "file": "shots/standards-alignment-01.png",
+        "title": "Standards Alignment",
+        "text": "Open Standards Alignment for pathway work grouped under the five DESE superintendent standards, with the AASA crosswalk."
+      },
+      {
+        "file": "shots/standards-alignment-02.png",
+        "title": "Expand the evidence",
+        "text": "Expand all or open a single standard to review events, completed work, earned hours, and sample goals."
+      },
+      {
+        "file": "shots/standards-alignment-03.png",
+        "title": "Print report",
+        "text": "Print or save the report as a PDF to discuss with your board. Adapt sample goals to your district."
+      },
+      {
+        "file": "shots/standards-alignment-04.png",
+        "title": "Collapse the report",
+        "text": "Collapse all returns to a compact list. Evaluation details appear only for authorized roles."
+      }
+    ]
+  },
+  {
+    "id": "your-pathway",
+    "title": "Your pathway",
+    "summary": "Where you are, what is next, and how phases work.",
+    "roles": [
+      "sup"
+    ],
+    "video": "videos/your-pathway.mp4",
+    "captions": "videos/your-pathway.vtt",
+    "seconds": 38,
+    "shots": [
+      {
+        "file": "shots/your-pathway-01.png",
+        "title": "Your next step",
+        "text": "The one thing to do now, with a button that does it, and your progress toward this year’s completion badge."
+      },
+      {
+        "file": "shots/your-pathway-02.png",
+        "title": "Where you are",
+        "text": "Your phase (Onboarding, Year 1, Year 2, or Year 3), your coach, and your mentor."
+      },
+      {
+        "file": "shots/your-pathway-03.png",
+        "title": "Leadership pipeline",
+        "text": "Your total hours, phases completed, and what is left for the current phase badge."
+      },
+      {
+        "file": "shots/your-pathway-04.png",
+        "title": "Coming up",
+        "text": "Your next sessions, coaching calls, and assignments due. Click one to open the class."
+      },
+      {
+        "file": "shots/your-pathway-05.png",
+        "title": "The four phases",
+        "text": "Each phase earns a completion badge. Click a phase to see its events below."
+      },
+      {
+        "file": "shots/your-pathway-06.png",
+        "title": "An event",
+        "text": "Title first, then format, hours, and date. Details shows the ALE, standard, and evaluation indicators."
+      },
+      {
+        "file": "shots/your-pathway-07.png",
+        "title": "Badges, Hours, Evaluation, Standards",
+        "text": "Short summaries. Each card opens its own tab."
+      }
+    ]
+  },
+  {
+    "id": "calendar",
+    "title": "Using the calendar",
+    "summary": "See every session, coaching call, and due date by month.",
+    "roles": [
+      "sup",
+      "coach",
+      "masa"
+    ],
+    "video": "videos/calendar.mp4",
+    "captions": "videos/calendar.vtt",
+    "seconds": 23,
+    "shots": [
+      {
+        "file": "shots/calendar-01.png",
+        "title": "Change months",
+        "text": "Use ‹ and › to move between months, and Today to come back."
+      },
+      {
+        "file": "shots/calendar-02.png",
+        "title": "Colors",
+        "text": "Sessions, coaching, assignments due, offerings you can still enroll in, and completed classes."
+      },
+      {
+        "file": "shots/calendar-03.png",
+        "title": "An item",
+        "text": "Click any item to open that class."
+      },
+      {
+        "file": "shots/calendar-04.png",
+        "title": "The month",
+        "text": "Today is circled. Dates marked as samples are filled in for the demo."
+      }
+    ]
+  },
+  {
+    "id": "course-learner",
+    "title": "Taking a course",
+    "summary": "Home, Modules, requirements, assignments, quizzes, and pathway credit.",
+    "roles": [
+      "sup",
+      "coach"
+    ],
+    "video": "videos/course-learner.mp4",
+    "captions": "videos/course-learner.vtt",
+    "seconds": 53,
+    "shots": [
+      {
+        "file": "shots/course-learner-01.png",
+        "title": "Course navigation",
+        "text": "Home, Modules, Assignments, Discussions, Resources, and People."
+      },
+      {
+        "file": "shots/course-learner-02.png",
+        "title": "Your progress",
+        "text": "Requirements you have finished in this course."
+      },
+      {
+        "file": "shots/course-learner-03.png",
+        "title": "Announcements",
+        "text": "News from your instructor, newest first."
+      },
+      {
+        "file": "shots/course-learner-04.png",
+        "title": "Modules",
+        "text": "The course by week or topic. Each item shows what it takes to finish."
+      },
+      {
+        "file": "shots/course-learner-05.png",
+        "title": "Locked module",
+        "text": "Opens when you finish the module before it, or on its date."
+      },
+      {
+        "file": "shots/course-learner-06.png",
+        "title": "Videos and pages",
+        "text": "Videos play in the course. Watching alone never finishes a course."
+      },
+      {
+        "file": "shots/course-learner-07.png",
+        "title": "Assignments and quizzes",
+        "text": "Everything to turn in, with due dates and your status."
+      },
+      {
+        "file": "shots/course-learner-08.png",
+        "title": "Quizzes",
+        "text": "Start the quiz, answer, and submit. Essays wait for your instructor."
+      },
+      {
+        "file": "shots/course-learner-09.png",
+        "title": "Pathway credit",
+        "text": "A live session counts when you turn in its survey, unless the class page says everything must be done. A self-paced course counts when everything is done, including its survey."
+      },
+      {
+        "file": "shots/course-learner-10.png",
+        "title": "Questions?",
+        "text": "Ask your instructor about the class right here; the answer comes to your email. For help with the site, use the support address."
+      }
+    ]
+  },
+  {
+    "id": "course-discussions",
+    "title": "Course discussions",
+    "summary": "Create, read, post, reply, moderate, and see unread posts.",
+    "roles": [
+      "sup",
+      "coach"
+    ],
+    "video": "videos/course-discussions.mp4",
+    "captions": "videos/course-discussions.vtt",
+    "seconds": 23,
+    "shots": [
+      {
+        "file": "shots/course-discussions-01.png",
+        "title": "Discussions",
+        "text": "A red number shows posts you have not read."
+      },
+      {
+        "file": "shots/course-discussions-02.png",
+        "title": "Topics",
+        "text": "Each discussion in the course. Instructors click New discussion and choose whether it is graded."
+      },
+      {
+        "file": "shots/course-discussions-03.png",
+        "title": "Read and reply",
+        "text": "Click Reply under a post, or write your own and click Post. Instructors can remove any post; others remove their own."
+      },
+      {
+        "file": "shots/course-discussions-04.png",
+        "title": "Who can see it",
+        "text": "Only people taking the course, its instructors, and program administrators."
+      }
+    ]
+  },
+  {
+    "id": "enrolling",
+    "title": "Enrolling in courses",
+    "summary": "Use the Course Catalog to sign up for workshops and events.",
+    "roles": [
+      "sup"
+    ],
+    "video": "videos/enrolling.mp4",
+    "captions": "videos/enrolling.vtt",
+    "seconds": 33,
+    "shots": [
+      {
+        "file": "shots/enrolling-01.png",
+        "title": "Browse & enroll",
+        "text": "Opens the Course Catalog (so does the Course Catalog tab)."
+      },
+      {
+        "file": "shots/enrolling-02.png",
+        "title": "My enrollments",
+        "text": "Everything you have signed up for."
+      },
+      {
+        "file": "shots/enrolling-03.png",
+        "title": "A standalone session",
+        "text": "Date, format, hours, and the DESE standard. On the Core Learning Path, standalone sessions add hours until the path reaches 33."
+      },
+      {
+        "file": "shots/enrolling-04.png",
+        "title": "Enroll",
+        "text": "Signs you up. It goes on your Coming up list and calendar."
+      },
+      {
+        "file": "shots/enrolling-05.png",
+        "title": "Pick a time",
+        "text": "When a session is offered twice, choose the time you’ll attend. If that time is full, you join its waitlist and get an email when a seat opens."
+      },
+      {
+        "file": "shots/enrolling-06.png",
+        "title": "Enrolled",
+        "text": "Shows your time. A confirmation email with a calendar invite follows (when the program has emails on). Click Drop if your plans change."
+      }
+    ]
+  },
+  {
+    "id": "session-survey",
+    "title": "Session sign-up and survey credit",
+    "summary": "Enroll in a live session, use its class page, and take the survey that counts it.",
+    "roles": [
+      "sup"
+    ],
+    "video": "videos/session-survey.mp4",
+    "captions": "videos/session-survey.vtt",
+    "seconds": 28,
+    "shots": [
+      {
+        "file": "shots/session-survey-01.png",
+        "title": "Enroll in a session",
+        "text": "Click a session’s title for when and where. Enroll opens the class: the join link, the documents, the recording, and the survey."
+      },
+      {
+        "file": "shots/session-survey-02.png",
+        "title": "The class page",
+        "text": "When, where, and the join link. Session documents open 30 minutes before it starts. With program emails on, a confirmation with a calendar invite arrives too."
+      },
+      {
+        "file": "shots/session-survey-03.png",
+        "title": "After the session",
+        "text": "Take the survey after the live session, or after you watch the recording. Turning it in counts the session on your pathway. If your instructor asks for everything to be done first, this page says so."
+      },
+      {
+        "file": "shots/session-survey-04.png",
+        "title": "The survey",
+        "text": "Say whether you joined live or watched the recording, rate the session, and name one thing you will do in your district."
+      },
+      {
+        "file": "shots/session-survey-05.png",
+        "title": "Credit at once",
+        "text": "Turn it in and the session counts on your pathway right away, toward your hours and badges. It counts once."
+      }
+    ]
+  },
+  {
+    "id": "sharing-goals",
+    "title": "Sharing & goals",
+    "summary": "Choose what each person sees, write your evaluation goals, and download your record.",
+    "roles": [
+      "sup"
+    ],
+    "video": "videos/sharing-goals.mp4",
+    "captions": "videos/sharing-goals.vtt",
+    "seconds": 33,
+    "shots": [
+      {
+        "file": "shots/sharing-goals-01.png",
+        "title": "Who can see my information?",
+        "text": "Open Sharing & goals. Choose, for each person assigned to you, what they can see. Administrators always see everything."
+      },
+      {
+        "file": "shots/sharing-goals-02.png",
+        "title": "Your coach",
+        "text": "Check or uncheck each item: pathway, standards, hours, goals, and coaching notes and submitted work. Then click Save sharing choices."
+      },
+      {
+        "file": "shots/sharing-goals-03.png",
+        "title": "Your board president",
+        "text": "Sees nothing until you share your goals, and then only your completed learning with those goals. Mentors never see notes or your evaluation."
+      },
+      {
+        "file": "shots/sharing-goals-04.png",
+        "title": "My evaluation goals",
+        "text": "Under each standard, write the evaluation area, your goal, and how you will measure it, then click Save evaluation goals. No ratings, board comments, or student information."
+      },
+      {
+        "file": "shots/sharing-goals-05.png",
+        "title": "When you complete the pathway",
+        "text": "If you turn it on, your board president, and up to five others you name, get one email when you earn the certificate."
+      },
+      {
+        "file": "shots/sharing-goals-06.png",
+        "title": "My record",
+        "text": "Download everything the program holds about you as spreadsheet files in a .zip. Passwords are never included."
+      }
+    ]
+  },
+  {
+    "id": "hours-and-badges",
+    "title": "Hours, badges, and your evaluation",
+    "summary": "Log hours, count other learning, and use your badges with your board.",
+    "roles": [
+      "sup"
+    ],
+    "video": "videos/hours-and-badges.mp4",
+    "captions": "videos/hours-and-badges.vtt",
+    "seconds": 33,
+    "shots": [
+      {
+        "file": "shots/hours-and-badges-01.png",
+        "title": "Log hours",
+        "text": "Log coaching, mentoring, conferences, and other learning. An administrator approves them."
+      },
+      {
+        "file": "shots/hours-and-badges-02.png",
+        "title": "Hours form",
+        "text": "Pick the category, hours, date, and phase, add a note, and click Log hours."
+      },
+      {
+        "file": "shots/hours-and-badges-03.png",
+        "title": "Count other learning",
+        "text": "More › Count other learning asks to count equivalent learning (prior experience, district training) in place of an event."
+      },
+      {
+        "file": "shots/hours-and-badges-04.png",
+        "title": "Badges",
+        "text": "Yearly completion and Competency Series badges, and the MASA/TQC Pathway Certificate of Completion when all four yearly badges are earned."
+      },
+      {
+        "file": "shots/hours-and-badges-05.png",
+        "title": "Evaluation",
+        "text": "Choose MSBA, MCE Policy 1720, your district’s own tool, or standards only, on the Evaluation tab."
+      },
+      {
+        "file": "shots/hours-and-badges-06.png",
+        "title": "Print report",
+        "text": "Standards Alignment prints the report to bring to your board."
+      }
+    ]
+  },
+  {
+    "id": "coach-tools",
+    "title": "For coaches and mentors",
+    "summary": "See your people, log hours for them, and give feedback.",
+    "roles": [
+      "coach"
+    ],
+    "video": "videos/coach-tools.mp4",
+    "captions": "videos/coach-tools.vtt",
+    "seconds": 28,
+    "shots": [
+      {
+        "file": "shots/coach-tools-01.png",
+        "title": "Your roster",
+        "text": "You see only the superintendents assigned to you, and only what each one shares with you."
+      },
+      {
+        "file": "shots/coach-tools-02.png",
+        "title": "Pick a person",
+        "text": "Switch between the people you coach or mentor."
+      },
+      {
+        "file": "shots/coach-tools-03.png",
+        "title": "Their classes",
+        "text": "Open a class to see their progress, and their submitted work when they share notes and work with you. Grading belongs to the course instructor."
+      },
+      {
+        "file": "shots/coach-tools-04.png",
+        "title": "Their calendar and catalog",
+        "text": "The Calendar and Course Catalog tabs show their sessions, enrollments, and path, view only."
+      },
+      {
+        "file": "shots/coach-tools-05.png",
+        "title": "Log hours for them",
+        "text": "Mentors log Mentoring hours only. Hours wait for an administrator’s approval."
+      }
+    ]
+  },
+  {
+    "id": "course-building",
+    "title": "Building a course",
+    "summary": "Modules, pages, videos, documents, drafts, dates, requirements, and learner preview.",
+    "roles": [
+      "coach",
+      "admin"
+    ],
+    "video": "videos/course-building.mp4",
+    "captions": "videos/course-building.vtt",
+    "seconds": 53,
+    "shots": [
+      {
+        "file": "shots/course-building-01.png",
+        "title": "My classes",
+        "text": "Every course you are assigned to teach. Coaches and mentors who teach keep their usual tabs too."
+      },
+      {
+        "file": "shots/course-building-02.png",
+        "title": "Instructor tools",
+        "text": "Learner preview on the left; Publish or Unpublish on the right asks on the page first. Review submissions is on Assignments."
+      },
+      {
+        "file": "shots/course-building-03.png",
+        "title": "Credit for a live class",
+        "text": "Turning in the survey gives credit. Clear this box to ask for everything instead. Self-paced courses always need everything done, including the survey."
+      },
+      {
+        "file": "shots/course-building-04.png",
+        "title": "Announcements",
+        "text": "Post news to everyone taking the course, now or on a date."
+      },
+      {
+        "file": "shots/course-building-05.png",
+        "title": "Add a module",
+        "text": "One per week, unit, or topic. Set prerequisites and an unlock date."
+      },
+      {
+        "file": "shots/course-building-06.png",
+        "title": "Add to a module",
+        "text": "Page, video, slide show, resource, assignment, quiz, or discussion."
+      },
+      {
+        "file": "shots/course-building-07.png",
+        "title": "The editor",
+        "text": "Format text, add images, links, YouTube, Vimeo, Loom, or Google Drive videos, and documents. Set dates and the completion requirement."
+      },
+      {
+        "file": "shots/course-building-08.png",
+        "title": "Reorder",
+        "text": "Move items and modules up and down."
+      },
+      {
+        "file": "shots/course-building-09.png",
+        "title": "Learner preview",
+        "text": "See exactly what learners see. Drafts and future items are hidden."
+      },
+      {
+        "file": "shots/course-building-10.png",
+        "title": "Publish",
+        "text": "Drafts are visible only to instructors and administrators until you publish."
+      }
+    ]
+  },
+  {
+    "id": "course-grading",
+    "title": "Reviewing and grading work",
+    "summary": "Review submissions, rubrics, quizzes, question banks, and revisions.",
+    "roles": [
+      "coach",
+      "admin"
+    ],
+    "video": "videos/course-grading.mp4",
+    "captions": "videos/course-grading.vtt",
+    "seconds": 38,
+    "shots": [
+      {
+        "file": "shots/course-grading-01.png",
+        "title": "Open your course",
+        "text": "Open a course you teach from My classes."
+      },
+      {
+        "file": "shots/course-grading-02.png",
+        "title": "Review submissions",
+        "text": "Every assignment, quiz, and graded discussion in one place."
+      },
+      {
+        "file": "shots/course-grading-03.png",
+        "title": "Status for each person",
+        "text": "Not turned in, Submitted, Late, Missing, Needs revision, Reviewed, or Needs grading."
+      },
+      {
+        "file": "shots/course-grading-04.png",
+        "title": "Grade and feedback",
+        "text": "Read their work, score the rubric or points, and write feedback. Request revision opens a new attempt."
+      },
+      {
+        "file": "shots/course-grading-05.png",
+        "title": "Question bank",
+        "text": "Reusable multiple choice, true/false, short answer, and essay questions."
+      },
+      {
+        "file": "shots/course-grading-06.png",
+        "title": "Rubrics",
+        "text": "One row per line: what you look for, points, and ratings."
+      },
+      {
+        "file": "shots/course-grading-07.png",
+        "title": "Grading and notifications",
+        "text": "Default grading and which emails go to people taking the course."
+      }
+    ]
+  },
+  {
+    "id": "course-admin",
+    "title": "Administrators: courses and instructors",
+    "summary": "Create courses, assign instructors, and use templates.",
+    "roles": [
+      "admin"
+    ],
+    "video": "videos/course-admin.mp4",
+    "captions": "videos/course-admin.vtt",
+    "seconds": 23,
+    "shots": [
+      {
+        "file": "shots/course-admin-01.png",
+        "title": "Create a course",
+        "text": "Code, title, phase, standard, hours, and instructors. It starts as a draft."
+      },
+      {
+        "file": "shots/course-admin-02.png",
+        "title": "Course details",
+        "text": "Instructors are separate from coach and mentor roster assignments. You can start from a template."
+      },
+      {
+        "file": "shots/course-admin-03.png",
+        "title": "Every course",
+        "text": "Administrators can open, edit, and grade every course."
+      },
+      {
+        "file": "shots/course-admin-04.png",
+        "title": "Templates and copying",
+        "text": "Save as a template, apply one, or copy another course. Learner work is never copied."
+      }
+    ]
+  },
+  {
+    "id": "admin-import",
+    "title": "Administrators: import courses",
+    "summary": "Bring courses in from Canvas, Google Classroom, or a course list as unpublished drafts, using the synthetic sample export.",
+    "roles": [
+      "admin"
+    ],
+    "video": "videos/admin-import.mp4",
+    "captions": "videos/admin-import.vtt",
+    "seconds": 63,
+    "shots": [
+      {
+        "file": "shots/admin-import-01.png",
+        "title": "Import courses",
+        "text": "Under Program, open Import courses. Classes also has an Import courses button."
+      },
+      {
+        "file": "shots/admin-import-02.png",
+        "title": "Choose the source",
+        "text": "Canvas (.imscc), Google Classroom (Google Takeout), or a course list from another system (CSV or XLSX plus course files)."
+      },
+      {
+        "file": "shots/admin-import-03.png",
+        "title": "How to export",
+        "text": "Each source shows its export steps. Canvas: Settings, Export Course Content, Course."
+      },
+      {
+        "file": "shots/admin-import-04.png",
+        "title": "Practice safely",
+        "text": "The synthetic sample export is a made-up Canvas course."
+      },
+      {
+        "file": "shots/admin-import-05.png",
+        "title": "Four stages",
+        "text": "Source and upload, Check and choose, Preview and confirm, then Build and report."
+      },
+      {
+        "file": "shots/admin-import-06.png",
+        "title": "What we found",
+        "text": "Courses, modules, items, questions, and files found, with how many need attention."
+      },
+      {
+        "file": "shots/admin-import-07.png",
+        "title": "Choose",
+        "text": "On the same screen, pick the courses to bring in (Items to bring in lists each one). A long list starts unticked with a search box; up to 20 per import. Everything arrives unpublished."
+      },
+      {
+        "file": "shots/admin-import-08.png",
+        "title": "Roadmap details",
+        "text": "Give each course a code. Paste a description if the export has none. Phase, hours, standard, competencies, and instructors stay blank unless you set them."
+      },
+      {
+        "file": "shots/admin-import-09.png",
+        "title": "Warnings",
+        "text": "What can’t come across is listed first: rebuild, then needs attention. Notes fold away."
+      },
+      {
+        "file": "shots/admin-import-10.png",
+        "title": "Preview",
+        "text": "The modules and items that will be created, all as drafts."
+      },
+      {
+        "file": "shots/admin-import-11.png",
+        "title": "Confirm",
+        "text": "On the same screen. Existing courses are never overwritten. You can cancel while it runs."
+      },
+      {
+        "file": "shots/admin-import-12.png",
+        "title": "Import report",
+        "text": "Open each draft, fix what needs attention, or remove the imported drafts."
+      }
+    ]
+  },
+  {
+    "id": "admin-roster",
+    "title": "Administrators: roster and approvals",
+    "summary": "Approve work (with Undo), record attendance, add superintendents or a whole cohort, and review engagement.",
+    "roles": [
+      "admin"
+    ],
+    "video": "videos/admin-roster.mp4",
+    "captions": "videos/admin-roster.vtt",
+    "seconds": 68,
+    "shots": [
+      {
+        "file": "shots/admin-roster-01.png",
+        "title": "Program and Learner view",
+        "text": "Your tabs are grouped. Program: Roster Dashboard, Classes, PD Schedule, People & sign-in, Site settings, and Import courses. Learner view: the pathway tabs for the superintendent you pick."
+      },
+      {
+        "file": "shots/admin-roster-02.png",
+        "title": "At a glance",
+        "text": "How many superintendents are in each phase."
+      },
+      {
+        "file": "shots/admin-roster-03.png",
+        "title": "Waiting for approval",
+        "text": "Sessions marked complete, hours logged, and requests to count other learning."
+      },
+      {
+        "file": "shots/admin-roster-04.png",
+        "title": "Approve, Ask for more, or Decline",
+        "text": "Approved items count toward badges right away. Ask for more sends it back with your question; a decline asks for a short reason."
+      },
+      {
+        "file": "shots/admin-roster-05.png",
+        "title": "Approve several at once",
+        "text": "Tick items, or click Select all, then Approve selected."
+      },
+      {
+        "file": "shots/admin-roster-06.png",
+        "title": "Undo",
+        "text": "Every decision offers Undo for a few seconds. A bulk approve is one Undo."
+      },
+      {
+        "file": "shots/admin-roster-07.png",
+        "title": "Search",
+        "text": "Find someone by name or district. Click View to open their pathway."
+      },
+      {
+        "file": "shots/admin-roster-08.png",
+        "title": "Superintendent View",
+        "text": "See exactly what that superintendent sees."
+      },
+      {
+        "file": "shots/admin-roster-09.png",
+        "title": "Record attendance",
+        "text": "Give credit for a session to everyone who attended, at once."
+      },
+      {
+        "file": "shots/admin-roster-10.png",
+        "title": "Attendance",
+        "text": "Pick the session and date, check who attended, and click Save attendance."
+      },
+      {
+        "file": "shots/admin-roster-11.png",
+        "title": "Add superintendent",
+        "text": "Adds them to the roster and emails a link to set a password."
+      },
+      {
+        "file": "shots/admin-roster-12.png",
+        "title": "Add a cohort",
+        "text": "Paste a whole cohort from a spreadsheet and email everyone a sign-in link in one step."
+      },
+      {
+        "file": "shots/admin-roster-13.png",
+        "title": "Engagement report",
+        "text": "Sign-ins, sessions, and course activity for each superintendent (counts only), plus participant feedback, for the pilot review."
+      }
+    ]
+  },
+  {
+    "id": "admin-people",
+    "title": "Administrators: people and sign-in",
+    "summary": "Add people, send sign-in links, change roles, and turn accounts off.",
+    "roles": [
+      "admin"
+    ],
+    "video": "videos/admin-people.mp4",
+    "captions": "videos/admin-people.vtt",
+    "seconds": 28,
+    "shots": [
+      {
+        "file": "shots/admin-people-01.png",
+        "title": "Add a person",
+        "text": "For coaches, mentors, MASA staff, and program staff."
+      },
+      {
+        "file": "shots/admin-people-02.png",
+        "title": "Email link",
+        "text": "Emails a one-time link to set a password."
+      },
+      {
+        "file": "shots/admin-people-03.png",
+        "title": "More",
+        "text": "Edit name, Change email address, Copy link (a link you can send yourself), and Turn off."
+      },
+      {
+        "file": "shots/admin-people-04.png",
+        "title": "Role",
+        "text": "Member sees what the roster connects them to; Admin sees everything."
+      },
+      {
+        "file": "shots/admin-people-05.png",
+        "title": "Status and last sign-in",
+        "text": "Who can sign in, whose link is waiting, and when each person last signed in."
+      }
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "key": "phase-1",
+    "label": "Onboarding",
+    "kind": "COMPLETION"
+  },
+  {
+    "key": "phase-2",
+    "label": "Year 1",
+    "kind": "COMPLETION"
+  },
+  {
+    "key": "phase-3",
+    "label": "Year 2",
+    "kind": "COMPLETION"
+  },
+  {
+    "key": "phase-4",
+    "label": "Year 3",
+    "kind": "COMPLETION"
+  },
+  {
+    "key": "series-BOARD",
+    "label": "Board Relations",
+    "kind": "SERIES"
+  },
+  {
+    "key": "series-VISION",
+    "label": "Visionary Leadership",
+    "kind": "SERIES"
+  },
+  {
+    "key": "series-INSTR",
+    "label": "Instructional Leadership",
+    "kind": "SERIES"
+  },
+  {
+    "key": "series-MGTOPS",
+    "label": "Managerial Leadership",
+    "kind": "SERIES"
+  },
+  {
+    "key": "series-RELATE",
+    "label": "Relationships and Culture",
+    "kind": "SERIES"
+  },
+  {
+    "key": "series-GROWTH",
+    "label": "Leadership Growth",
+    "kind": "SERIES"
+  },
+  {
+    "key": "certificate",
+    "label": "Pathway Certificate",
+    "kind": "COMPLETED"
+  }
+]
