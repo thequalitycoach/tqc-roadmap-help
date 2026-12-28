@@ -106,7 +106,7 @@
       {
         "file": "shots/getting-around-06.png",
         "title": "Badges",
-        "text": "Review phase, Competency Series, and session badges."
+        "text": "Review your certificates, Competency Series badges, and session badges."
       },
       {
         "file": "shots/getting-around-07.png",
@@ -213,12 +213,12 @@
       {
         "file": "shots/phases-01.png",
         "title": "Phases",
-        "text": "Open Phases for Onboarding, Year 1, Year 2, and Year 3. Cards show badge status, hours, and required events."
+        "text": "Open Phases for Onboarding, Year 1, Year 2, and Year 3. Cards show hours, required events, and which phases are finished."
       },
       {
         "file": "shots/phases-02.png",
         "title": "Phase details",
-        "text": "Select a phase to see its ALEs, required events, your Years 2 and 3 path, and progress toward its badge."
+        "text": "Select a phase to see its ALEs, required events, your Years 2 and 3 path, and your progress."
       },
       {
         "file": "shots/phases-03.png",
@@ -235,7 +235,7 @@
   {
     "id": "badges",
     "title": "Using the Badges tab",
-    "summary": "Understand phase, series, and session badges and follow their standards.",
+    "summary": "Understand session and series badges, the two certificates, and their standards.",
     "roles": [
       "sup"
     ],
@@ -246,22 +246,22 @@
       {
         "file": "shots/badges-01.png",
         "title": "Badges",
-        "text": "Open Badges to review the yearly completion badges, Competency Series, and the MASA/TQC Pathway Certificate of Completion."
+        "text": "Each badge is a picture with its name: an outline until you earn it, then full color. The courses it needs are listed below it."
       },
       {
         "file": "shots/badges-02.png",
         "title": "Session badges",
-        "text": "Session badges show aligned DESE and AASA standards and earned hours."
+        "text": "One for each DESE standard, with the AASA standards it matches, the part of your evaluation it supports, and the sessions that count."
       },
       {
         "file": "shots/badges-03.png",
         "title": "Follow a standard",
-        "text": "Click a session badge to open its standard in Standards Alignment, with events and a sample goal."
+        "text": "See this standard opens it in Standards Alignment, with events and a sample goal."
       },
       {
         "file": "shots/badges-04.png",
         "title": "Back to badges",
-        "text": "Back returns to Badges. The certificate recognizes professional learning, not Missouri educator certification."
+        "text": "Back returns to Badges. Finishing earns certificates: one for Year 1 and one for the whole pathway. They recognize professional learning, not Missouri educator certification."
       },
       {
         "file": "shots/badges-05.png",
@@ -305,7 +305,7 @@
       {
         "file": "shots/hours-05.png",
         "title": "Approval and counting",
-        "text": "Member entries wait for administrator approval before they count toward phase badges. Mentors log Mentoring hours only."
+        "text": "Member entries wait for administrator approval before they count. Mentors log Mentoring hours only."
       }
     ]
   },
@@ -318,7 +318,7 @@
     ],
     "video": "videos/evaluation.mp4",
     "captions": "videos/evaluation.vtt",
-    "seconds": 23,
+    "seconds": 28,
     "shots": [
       {
         "file": "shots/evaluation-01.png",
@@ -337,6 +337,11 @@
       },
       {
         "file": "shots/evaluation-04.png",
+        "title": "How your learning lines up",
+        "text": "Open a standard to see what your board looks for, the sessions that build it, and the evidence you can show."
+      },
+      {
+        "file": "shots/evaluation-05.png",
         "title": "Use the alignment report",
         "text": "Standards Alignment organizes the evidence for board discussion and printing. Public preview choices are not saved."
       }
@@ -390,7 +395,7 @@
       {
         "file": "shots/your-pathway-01.png",
         "title": "Your next step",
-        "text": "The one thing to do now, with a button that does it, and your progress toward this year’s completion badge."
+        "text": "The one thing to do now, with a button that does it, and your progress in this phase."
       },
       {
         "file": "shots/your-pathway-02.png",
@@ -400,7 +405,7 @@
       {
         "file": "shots/your-pathway-03.png",
         "title": "Leadership pipeline",
-        "text": "Your total hours, phases completed, and what is left for the current phase badge."
+        "text": "Your total hours, phases completed, and what is left in the current phase."
       },
       {
         "file": "shots/your-pathway-04.png",
@@ -410,7 +415,7 @@
       {
         "file": "shots/your-pathway-05.png",
         "title": "The four phases",
-        "text": "Each phase earns a completion badge. Click a phase to see its events below."
+        "text": "Onboarding through Year 3. Click a phase to see what’s included and its events below."
       },
       {
         "file": "shots/your-pathway-06.png",
@@ -710,7 +715,7 @@
       {
         "file": "shots/hours-and-badges-04.png",
         "title": "Badges",
-        "text": "Yearly completion and Competency Series badges, and the MASA/TQC Pathway Certificate of Completion when all four yearly badges are earned."
+        "text": "Session and Competency Series badges, the Year 1 Certificate, and the MASA/TQC Pathway Certificate of Completion when all four phases are finished."
       },
       {
         "file": "shots/hours-and-badges-05.png",
@@ -772,7 +777,7 @@
     ],
     "video": "videos/course-building.mp4",
     "captions": "videos/course-building.vtt",
-    "seconds": 53,
+    "seconds": 58,
     "shots": [
       {
         "file": "shots/course-building-01.png",
@@ -791,36 +796,41 @@
       },
       {
         "file": "shots/course-building-04.png",
+        "title": "Session recordings",
+        "text": "After a Zoom session, click Add recording to upload the video (up to 3 GB) or paste its link. Everyone in the class can watch it here."
+      },
+      {
+        "file": "shots/course-building-05.png",
         "title": "Announcements",
         "text": "Post news to everyone taking the course, now or on a date."
       },
       {
-        "file": "shots/course-building-05.png",
+        "file": "shots/course-building-06.png",
         "title": "Add a module",
         "text": "One per week, unit, or topic. Set prerequisites and an unlock date."
       },
       {
-        "file": "shots/course-building-06.png",
+        "file": "shots/course-building-07.png",
         "title": "Add to a module",
         "text": "Page, video, slide show, resource, assignment, quiz, or discussion."
       },
       {
-        "file": "shots/course-building-07.png",
+        "file": "shots/course-building-08.png",
         "title": "The editor",
         "text": "Format text, add images, links, YouTube, Vimeo, Loom, or Google Drive videos, and documents. Set dates and the completion requirement."
       },
       {
-        "file": "shots/course-building-08.png",
+        "file": "shots/course-building-09.png",
         "title": "Reorder",
         "text": "Move items and modules up and down."
       },
       {
-        "file": "shots/course-building-09.png",
+        "file": "shots/course-building-10.png",
         "title": "Learner preview",
         "text": "See exactly what learners see. Drafts and future items are hidden."
       },
       {
-        "file": "shots/course-building-10.png",
+        "file": "shots/course-building-11.png",
         "title": "Publish",
         "text": "Drafts are visible only to instructors and administrators until you publish."
       }

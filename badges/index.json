@@ -1,23 +1,8 @@
 [
   {
-    "key": "phase-1",
-    "label": "Onboarding",
-    "kind": "COMPLETION"
-  },
-  {
     "key": "phase-2",
-    "label": "Year 1",
-    "kind": "COMPLETION"
-  },
-  {
-    "key": "phase-3",
-    "label": "Year 2",
-    "kind": "COMPLETION"
-  },
-  {
-    "key": "phase-4",
-    "label": "Year 3",
-    "kind": "COMPLETION"
+    "label": "Year 1 Certificate",
+    "kind": "COMPLETED"
   },
   {
     "key": "series-BOARD",
