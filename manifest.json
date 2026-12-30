@@ -116,7 +116,7 @@
       {
         "file": "shots/getting-around-08.png",
         "title": "Evaluation",
-        "text": "Choose MSBA, MCE Policy 1720, a local tool, or standards only. This tab is hidden from mentors."
+        "text": "Add your district’s own evaluation. The site suggests how it lines up with the DESE standards, and you approve it. This tab is hidden from mentors."
       },
       {
         "file": "shots/getting-around-09.png",
@@ -241,7 +241,7 @@
     ],
     "video": "videos/badges.mp4",
     "captions": "videos/badges.vtt",
-    "seconds": 28,
+    "seconds": 33,
     "shots": [
       {
         "file": "shots/badges-01.png",
@@ -250,23 +250,28 @@
       },
       {
         "file": "shots/badges-02.png",
+        "title": "Coming soon",
+        "text": "The optional Advocacy Badge shows what it will measure. It isn’t open yet, so there is nothing to enroll in."
+      },
+      {
+        "file": "shots/badges-03.png",
         "title": "Session badges",
         "text": "One for each DESE standard, with the AASA standards it matches, the part of your evaluation it supports, and the sessions that count."
       },
       {
-        "file": "shots/badges-03.png",
+        "file": "shots/badges-04.png",
         "title": "Follow a standard",
         "text": "See this standard opens it in Standards Alignment, with events and a sample goal."
       },
       {
-        "file": "shots/badges-04.png",
+        "file": "shots/badges-05.png",
         "title": "Back to badges",
         "text": "Back returns to Badges. Finishing earns certificates: one for Year 1 and one for the whole pathway. They recognize professional learning, not Missouri educator certification."
       },
       {
-        "file": "shots/badges-05.png",
+        "file": "shots/badges-06.png",
         "title": "Proof of growth",
-        "text": "Each earned badge opens a printable page of the sessions, dates, evidence, and indicators covered, to share with your board president."
+        "text": "Each earned badge opens a printable page of the sessions, dates, evidence, and competencies covered, to share with your board president."
       }
     ]
   },
@@ -312,7 +317,7 @@
   {
     "id": "evaluation",
     "title": "Using the Evaluation tab",
-    "summary": "Choose the board’s evaluation tool and prepare a blank local tool.",
+    "summary": "Add your district’s evaluation, check the suggested match, and see how your learning lines up.",
     "roles": [
       "sup"
     ],
@@ -323,22 +328,22 @@
       {
         "file": "shots/evaluation-01.png",
         "title": "Evaluation",
-        "text": "Open Evaluation and choose MSBA, MCE Policy 1720, a local tool, or standards only. Mentors cannot see this tab."
+        "text": "Open Evaluation and add your district’s own evaluation. The site suggests how it lines up with the DESE standards, and you approve it. Mentors cannot see this tab."
       },
       {
         "file": "shots/evaluation-02.png",
-        "title": "Pick a tool",
-        "text": "Your choice saves right away. Badges and Standards Alignment follow it."
+        "title": "Add your evaluation",
+        "text": "Upload a blank copy or paste a public link. Do not upload ratings, board comments, or student information."
       },
       {
         "file": "shots/evaluation-03.png",
-        "title": "Your local tool",
-        "text": "Name the district’s tool and upload a blank copy only. Do not upload ratings, board comments, or student information."
+        "title": "Check the match",
+        "text": "The site suggests which part of the evaluation goes with each DESE standard. Fix anything that is wrong, then approve it."
       },
       {
         "file": "shots/evaluation-04.png",
         "title": "How your learning lines up",
-        "text": "Open a standard to see what your board looks for, the sessions that build it, and the evidence you can show."
+        "text": "Open a standard to see what the standard looks for, the sessions that build it, and the evidence you can show."
       },
       {
         "file": "shots/evaluation-05.png",
@@ -420,7 +425,7 @@
       {
         "file": "shots/your-pathway-06.png",
         "title": "An event",
-        "text": "Title first, then format, hours, and date. Details shows the ALE, standard, and evaluation indicators."
+        "text": "Title first, then format, hours, and date. Details shows the ALE, standard, and competencies."
       },
       {
         "file": "shots/your-pathway-07.png",
@@ -720,7 +725,7 @@
       {
         "file": "shots/hours-and-badges-05.png",
         "title": "Evaluation",
-        "text": "Choose MSBA, MCE Policy 1720, your district’s own tool, or standards only, on the Evaluation tab."
+        "text": "Add your district’s own evaluation on the Evaluation tab, and see which part of it your badges support."
       },
       {
         "file": "shots/hours-and-badges-06.png",
